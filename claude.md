@@ -17,3 +17,5 @@
 - Navigation visible sur ordinateur et menu ouvrable au clavier sur mobile; Échap et clic sur un lien ferment le menu.
 - Pages responsive, focus visible et préférences de mouvement réduit respectées.
 - Vouvoiement partout; flèches : → page du site, ↗ autre site.
+- Photos dans `images/`, copiées depuis le site du robot : ne jamais modifier `projet_ROB3/`.
+- Quand le robot avance (nouvelle séance terminée), mettre à jour l’état du projet sur l’accueil et dans `projets/`.

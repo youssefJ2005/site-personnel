@@ -38,9 +38,6 @@ a:active,button:active{transform:translateY(0) scale(.97);transition-duration:90
 
 @media(max-width:767px){.reveal-on-scroll{transform:translateY(8px);transition-duration:280ms;transition-delay:0ms!important}}
 
-.words-ready .word-reveal{display:inline-block;animation:word-arrive 320ms cubic-bezier(.22,1,.36,1) var(--word-delay,0ms) backwards}
-@keyframes word-arrive{from{opacity:0;transform:translateY(8px)}}
-@media(prefers-reduced-motion:reduce){.words-ready .word-reveal{animation:none}}
 
 .skip-link{position:fixed;left:16px;top:-60px;z-index:20;background:#f1f1f1;color:#151515;padding:12px 18px;border-radius:8px;font-weight:700}.skip-link:focus{top:12px;color:#151515}
 html{scroll-padding-top:84px}
@@ -55,3 +52,12 @@ html{scroll-padding-top:84px}
 @media(max-width:767px){.inner-page h1{font-size:clamp(42px,12vw,72px)}.site-footer{gap:8px 15px}}
 .home-hero h1 .word-reveal{color:inherit}
 .contact-strip .pill{justify-self:start}
+
+/* Photos du robot et informations du projet */
+.home-hero{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}.home-hero h1{font-size:clamp(50px,7.4vw,104px)}
+.hero-photo{margin:0}.hero-photo img,.project-images img,.project-gallery img{display:block;width:100%;height:auto;border-radius:14px}.hero-photo figcaption,.project-gallery figcaption,.project-images p{font-size:14px;color:#d0d0d0;margin:10px 0 0}
+.project-images{display:grid;gap:12px;align-self:center}
+.project-gallery{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:26px 0}.project-gallery figure{margin:0}.project-gallery img{aspect-ratio:5/3;object-fit:cover}
+.facts{margin:26px 0;border-bottom:1px solid var(--line)}.facts div{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:15px 0;border-top:1px solid var(--line)}.facts dt{font-weight:700}.facts dd{margin:0;color:#e4e4e4}
+.skills{margin-top:64px}.skills h2{font-size:clamp(30px,4.4vw,46px);line-height:1.12;letter-spacing:-.035em;margin:0 0 10px}
+@media(max-width:767px){.home-hero{grid-template-columns:1fr;gap:30px;padding-top:44px}.project-gallery{grid-template-columns:1fr}.facts div{grid-template-columns:1fr;gap:2px}}

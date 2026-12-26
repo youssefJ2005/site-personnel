@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://youssefjemai.fr/sitemap.xml
