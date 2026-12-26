@@ -61,3 +61,5 @@ html{scroll-padding-top:84px}
 .facts{margin:26px 0;border-bottom:1px solid var(--line)}.facts div{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:15px 0;border-top:1px solid var(--line)}.facts dt{font-weight:700}.facts dd{margin:0;color:#e4e4e4}
 .skills{margin-top:64px}.skills h2{font-size:clamp(30px,4.4vw,46px);line-height:1.12;letter-spacing:-.035em;margin:0 0 10px}
 @media(max-width:767px){.home-hero{grid-template-columns:1fr;gap:30px;padding-top:44px}.project-gallery{grid-template-columns:1fr}.facts div{grid-template-columns:1fr;gap:2px}}
+.project-gallery{display:block;columns:2;column-gap:18px}.project-gallery figure{break-inside:avoid;margin:0 0 18px}.project-gallery img{aspect-ratio:auto}
+@media(max-width:767px){.project-gallery{columns:1}}
