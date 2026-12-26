@@ -13,7 +13,9 @@
 - Garder les deux adresses mail fournies et le lien vers `https://rob.youssefjemai.fr/robot_modulaire/`.
 
 ## Interface
-- Palette gris charbon et niveaux de gris; fond plus clair qu’un noir presque pur.
+- Palette graphite chaud : niveaux de gris teintés chaud (fond #2c2a26 / #272523, texte ivoire, pas de blanc pur) et un seul accent sable #d9c7a6 pour l’action principale et la sélection; éviter un fond noir presque pur.
+- Boutons et icônes : coins continus G2 (`corner-shape: squircle`, repli en arrondi classique).
+- Fond 3D de l’accueil : `fond3d.js` et `fond3d.bin` sont copiés depuis le site du robot (`outils/nuage.py`) ; ne pas les modifier ici.
 - Navigation visible sur ordinateur et menu ouvrable au clavier sur mobile; Échap et clic sur un lien ferment le menu.
 - Pages responsive, focus visible et préférences de mouvement réduit respectées.
 - Vouvoiement partout; flèches : → page du site, ↗ autre site.
