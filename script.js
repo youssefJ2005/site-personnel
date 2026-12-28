@@ -44,3 +44,13 @@ if ('IntersectionObserver' in window && !reducedMotion) {
 
 const glassHeader = document.querySelector('.site-header, .bar');
 if (glassHeader) { let glassQueued = false; const updateGlass = () => { glassHeader.classList.toggle('is-scrolled', window.scrollY > 8); glassQueued = false; }; window.addEventListener('scroll', () => { if (!glassQueued) { glassQueued = true; requestAnimationFrame(updateGlass); } }, { passive: true }); updateGlass(); }
+
+// Animations du robot : jouées une fois quand elles arrivent à l'écran, puis au survol ou au toucher.
+document.querySelectorAll('video.boucle').forEach(video => {
+  const play = () => { if (video.paused || video.ended) { video.currentTime = 0; video.play().catch(() => {}); } };
+  video.addEventListener('click', play);
+  if (reducedMotion || !('IntersectionObserver' in window)) return;
+  video.addEventListener('pointerenter', play);
+  const once = new IntersectionObserver(([entry]) => { if (entry.isIntersecting) { play(); once.disconnect(); } }, { threshold: 0.6 });
+  once.observe(video);
+});

@@ -96,3 +96,6 @@ h1,h2,h3{font-weight:600}
 .pill{background:var(--accent);color:var(--on-accent)}.pill:hover{background:var(--accent-hover);color:var(--on-accent)}
 @media(hover:hover) and (pointer:fine){.pill:hover{background:var(--accent-hover)}}
 .project-feature{background:linear-gradient(120deg,#3b3833cc,#2c2a2633)}
+
+.project-images video,.project-gallery video{display:block;width:100%;height:auto;aspect-ratio:5/3;border-radius:14px;background:#0b0f14}
+.site-header,.site-header.is-scrolled{background:#2c2a26f7}
